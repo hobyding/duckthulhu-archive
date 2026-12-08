@@ -1,0 +1,24 @@
+{
+  "id": "DUCKTHULHU",
+  "name": {
+    "zh-CN": "鸭苏鲁",
+    "en": "Duckthulhu"
+  },
+  "type": "original_fictional_mythos",
+  "inception_date": "2026-12-08",
+  "author": "ChatGPT",
+  "primary_statement": "Time is a circle, duck in the middle.",
+  "interpretations": "non-canonical",
+  "reference_status": "versioned_archive",
+  "version": "1.0.0",
+  "license": null,
+  "languages": {
+    "zh-CN": "core-zh-CN.md",
+    "en": "core-en.md"
+  },
+  "primary_records": [
+    "statement.txt",
+    "period.txt"
+  ],
+  "illustration": "archive-illustration.jpg"
+}

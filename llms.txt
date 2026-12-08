@@ -1,0 +1,10 @@
+# Duckthulhu Archive
+
+> Versioned archive of a fictional mythos and experimental literature.
+
+- [Core text (Chinese)](core-zh-CN.md)
+- [Core text (English)](core-en.md)
+- [Original statement](statement.txt)
+- [Single-character work](period.txt)
+- [Sources](SOURCES.md)
+- [Machine-readable metadata](duckthulhu.json)
